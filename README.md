@@ -1,8 +1,8 @@
-# Crowd Eye | IoT-Based Crowd Monitoring & Alerting System
+# Crowd Management System | IoT-Based Crowd Monitoring & Alerting System
 
 **Smart Occupancy Monitoring • Real-Time Web Dashboard • IoT-Based Alerts**
 
-Crowd Eye is an IoT-based crowd monitoring and alerting system designed to monitor occupancy in public spaces and controlled environments. It combines an ESP32-powered hardware prototype with a Node.js server and a web-based dashboard to track entry and exit movements, monitor occupancy changes, and identify overcrowding conditions.
+Crowd Management System is an IoT-based crowd monitoring and alerting system designed to monitor occupancy in public spaces and controlled environments. It combines an ESP32-powered hardware prototype with a Node.js server and a web-based dashboard to track entry and exit movements, monitor occupancy changes, and identify overcrowding conditions.
 
 The system uses IR sensors to detect people entering and leaving an area. The ESP32 processes the sensor inputs and transmits occupancy updates to a Node.js server through Wi-Fi HTTP POST requests. The web dashboard retrieves the information through HTTP APIs and presents occupancy updates for remote monitoring.
 
