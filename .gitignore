@@ -53,3 +53,5 @@ temp/
 # System files
 .vscode/settings.json
 .vscode/launch.json
+# Local Netlify folder
+.netlify
